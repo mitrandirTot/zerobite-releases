@@ -1,0 +1,53 @@
+# ZeroBite — рекламні мережі (власний список). Блокуються ЛИШЕ в режимі «На позиції» (П14, рішення Михайла 03.12);
+# у звичайному режимі рекламу не чіпаємо. Збіг — за доменом і всіма піддоменами.
+# domain	мережа
+doubleclick.net	Google Ads (DoubleClick)
+googleadservices.com	Google Ads
+googlesyndication.com	Google AdSense / AdMob
+googletagservices.com	Google Ads
+admob.com	Google AdMob
+adservice.google.com	Google Ads
+app-measurement.com	Google Ads (вимірювання)
+applovin.com	AppLovin
+applvn.com	AppLovin
+unityads.unity3d.com	Unity Ads
+ads.unity3d.com	Unity Ads
+ironsrc.com	ironSource
+ironsrc.mobi	ironSource
+supersonicads.com	ironSource
+mopub.com	MoPub
+adcolony.com	AdColony
+vungle.com	Vungle (Liftoff)
+liftoff.io	Liftoff
+inmobi.com	InMobi
+chartboost.com	Chartboost
+mintegral.com	Mintegral
+mintegral.net	Mintegral
+rayjump.com	Mintegral
+pangle.io	Pangle (ByteDance)
+pangleglobal.com	Pangle (ByteDance)
+ads.tiktok.com	TikTok Ads
+bidmachine.io	BidMachine
+fyber.com	Fyber (Digital Turbine)
+inner-active.mobi	Fyber (Digital Turbine)
+smaato.net	Smaato
+startappservice.com	Start.io
+start.io	Start.io
+tapjoy.com	Tapjoy
+tapjoyads.com	Tapjoy
+adsrvr.org	The Trade Desk
+criteo.com	Criteo
+criteo.net	Criteo
+taboola.com	Taboola
+outbrain.com	Outbrain
+amazon-adsystem.com	Amazon Ads
+an.facebook.com	Meta Audience Network
+ads.linkedin.com	LinkedIn Ads
+ads-api.twitter.com	X Ads
+ads.x.com	X Ads
+adnxs.com	Xandr
+rubiconproject.com	Magnite
+pubmatic.com	PubMatic
+openx.net	OpenX
+yieldmo.com	Yieldmo
+moloco.com	Moloco
