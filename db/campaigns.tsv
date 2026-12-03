@@ -1,0 +1,109 @@
+# ZeroBite — кампанії проти військових (публічні звіти CERT-UA, NCSC UK, Google GTIG). Зібрано: 2026-12-03; записів 107
+# kind	value	level	campaign	what	source	date
+d	212nj0b42w.web.telegram-account.host	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	658pvbhj2k7veemmv4.web.telegram-account.host	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	accept-action.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	add-signal-group.com	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	add-signal-groups.com	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	bitter-hall-1c0c.ochiplus.workers.dev	block	UAC-0210 (модифікований «Очі»)	Cloudflare Workers — приймач викрадених даних модифікованого «Очі»	https://cert.gov.ua/article/6280563	2024-09-04
+d	cancel-action.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	cancel-auth.site	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	check-active.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	civildefense.com.ua	block	UNC5812 «Civil Defense» — CRAXSRAT/SUNSPINNER	лендинг кампанії: роздача Android CRAXSRAT і Windows-шкідників (Telegram-канал «Civil Defense»)	https://cloud.google.com/blog/topics/threat-intelligence/russian-espionage-influence-ukrainian-military-recruits-anti-mobilization-narratives	2024-10-28
+d	confirm-signal.site	block	UNC4221 (UAC-0185)	фішинг: інструкція прив'язки пристрою Signal (QR зловмисника)	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	confirmphone.site	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	delta.milgov.site	block	UAC-0185 (UNC4221)	фішинг: підробка DELTA / mil.gov.ua (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	drive-share.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	falling-rice-4afa.ochiplus.workers.dev	block	UAC-0210 (модифікований «Очі»)	Cloudflare Workers — приймач викрадених даних модифікованого «Очі»	https://cert.gov.ua/article/6280563	2024-09-04
+d	fu-laravel.onrender.com	block	UNC5812 «Civil Defense» — CRAXSRAT/SUNSPINNER	хост, що використовує приманка SUNSPINNER	https://cloud.google.com/blog/topics/threat-intelligence/russian-espionage-influence-ukrainian-military-recruits-anti-mobilization-narratives	2024-10-28
+d	google.drive-share.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	google.share-drive.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	griselda-edu.com.ua	block	HYDRA під GRISELDA	підроблений сайт GRISELDA, роздача Griselda.apk (HYDRA)	https://cert.gov.ua/article/6280563	2024-09-04
+d	griselda.biz.ua	block	HYDRA під GRISELDA	підроблений сайт GRISELDA, роздача Griselda.apk (HYDRA)	https://cert.gov.ua/article/6280563	2024-09-04
+d	griselda.co.ua	block	HYDRA під GRISELDA	підроблений сайт GRISELDA, роздача Griselda.apk (HYDRA)	https://cert.gov.ua/article/6280563	2024-09-04
+d	group-invitation.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	group-signal.com	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	group-teneta.online	block	UNC4221 (UAC-0185)	фішинг: підробка під Кропиву/Тенету — запрошення в групу Signal з QR прив'язки (також у https://cert.gov.ua/article/6281632, 2024-12-07)	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	group.kropyva.site	block	UNC4221 (UAC-0185)	фішинг: підробка під Кропиву/Тенету — запрошення в групу Signal з QR прив'язки (також у https://cert.gov.ua/article/6281632, 2024-12-07)	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	group.teneta.site	block	UAC-0185 (UNC4221)	фішинг: підробка Кропиви/Тенети, QR через wss://kropyva[.]group/qr (блок 2024-01-16)	https://cert.gov.ua/article/6281632	2024-12-07
+d	groups-signal.site	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	h315225216.nichost.ru	block	UNC5812 «Civil Defense» — CRAXSRAT/SUNSPINNER	резолвер у приманці SUNSPINNER; звідси качається CivilDefense.apk (CRAXSRAT)	https://cloud.google.com/blog/topics/threat-intelligence/russian-espionage-influence-ukrainian-military-recruits-anti-mobilization-narratives	2024-10-28
+d	helperanalytics.ru	warn	UNC4221 (UAC-0185)	у таблиці IOC у блоці «Fake Kropyva group invites»; роль окремо не описана	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	images.stockmemory.site	warn	UAC-0145 (субкластер Sandworm) — COWARDDUCK	звідси COWARDDUCK отримує команди (C2-канал); CERT-UA позначив як «легітимний ресурс»	https://cert.gov.ua/article/6318437	2026-07-15
+d	images.stockmemory.space	warn	UAC-0145 (субкластер Sandworm) — COWARDDUCK	звідси COWARDDUCK отримує команди (C2-канал); CERT-UA позначив як «легітимний ресурс»	https://cert.gov.ua/article/6318437	2026-07-15
+d	kropyva.group	block	UAC-0185 (UNC4221)	фішинг: підробка Кропиви/Тенети, QR через wss://kropyva[.]group/qr (блок 2024-01-16)	https://cert.gov.ua/article/6281632	2024-12-07
+d	kropyva.site	block	UAC-0185 (UNC4221)	фішинг: підробка Кропиви/Тенети, QR через wss://kropyva[.]group/qr (блок 2024-01-16)	https://cert.gov.ua/article/6281632	2024-12-07
+d	milgov.host	block	UAC-0185 (UNC4221)	фішинг: підробка DELTA / mil.gov.ua (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	milgov.site	block	UAC-0185 (UNC4221)	фішинг: підробка DELTA / mil.gov.ua (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	ochiplus.workers.dev	block	UAC-0210 (модифікований «Очі»)	Cloudflare Workers — приймач викрадених даних модифікованого «Очі»	https://cert.gov.ua/article/6280563	2024-09-04
+d	passport-ukr-net.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	princess-mens.click	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	роздача princess.apk (CAMELSPY)	https://cert.gov.ua/article/6288271	2026-04-15
+d	princessclub.best	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	роздача princess.apk (CAMELSPY)	https://cert.gov.ua/article/6288271	2026-04-15
+d	protect-password.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	qsrgh.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	qweasdzx.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	share-drive.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	signal-confirm.site	block	UNC4221 (UAC-0185)	фішинг: інструкція прив'язки пристрою Signal (QR зловмисника) (також у https://cert.gov.ua/article/6281632, 2024-12-07)	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signal-device-off.online	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signal-group-add.com	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signal-group.site	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signal-group.tech	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signal-groups-add.com	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signal-groups.site	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signal-groups.tech	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signal-protect.host	block	UNC4221 (UAC-0185)	фішинг: підроблене «сповіщення безпеки» Signal	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signal-security.online	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signal-security.site	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signalgroup.site	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	signals-group.com	block	UNC5792 (≈ UAC-0195)	фішинг: підроблене запрошення в групу Signal → прив'язка пристрою зловмисника	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	spam.web-telegram.host	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	teiegram.host	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	telegram-account.host	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	telegram-auth.website	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	telegram-confirm.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	telegram.check-active.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	telegram.qweasdzx.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	telegramm-account.site	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	teneta.add-group.site	block	UNC4221 (UAC-0185)	фішинг: підробка під Кропиву/Тенету — запрошення в групу Signal з QR прив'язки	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	teneta.group	block	UNC4221 (UAC-0185)	фішинг: підробка під Кропиву/Тенету — запрошення в групу Signal з QR прив'язки (також у https://cert.gov.ua/article/6281632, 2024-12-07)	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	teneta.join-group.online	block	UNC4221 (UAC-0185)	фішинг: підробка під Кропиву/Тенету — запрошення в групу Signal з QR прив'язки	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+d	teneta.site	block	UAC-0185 (UNC4221)	фішинг: підробка Кропиви/Тенети, QR через wss://kropyva[.]group/qr (блок 2024-01-16)	https://cert.gov.ua/article/6281632	2024-12-07
+d	web-telegram.host	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	web.teiegram.host	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	web.telegram-account.host	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	web.telegramm-account.site	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	web.web.telegram-account.host	block	UAC-0185 (UNC4221)	фішинг облікових даних Telegram/підтвердження входу (блок 2022-09-12)	https://cert.gov.ua/article/6281632	2024-12-07
+d	whatsapp-confirm.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	whatsapp.group-invitation.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	whatsapp.protect-password.site	block	UAC-0185 (UNC4221)	фішинг акаунтів Signal/WhatsApp/Telegram/пошти (блок 2024-03-29)	https://cert.gov.ua/article/6281632	2024-12-07
+d	www.google-drive.site	block	UAC-0185 (UNC4221)	фішинг месенджерів/акаунтів (блок 2024-03-29); у джерелі лише з www.	https://cert.gov.ua/article/6281632	2024-12-07
+h	07d9deaace25d90fc91b31849dfc12b2fc3ac5ca90e317cfa165fe1d3553eead	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	842d96f208b567e58c5656017fb67df6.apk (CAMELSPY) — Android-шпигун	https://cert.gov.ua/article/6288271	2026-04-15
+h	0c6095acf2e075db839872a0a74000cfb8a3984fff719ac7e5cc11115eefedad	block	UAC-0145 (субкластер Sandworm) — COWARDDUCK	ESET.apk — «антивірус» у Signal; бекдор: контакти, файли, геопозиція в реальному часі, вивантаження через Dropbox	https://cert.gov.ua/article/6318437	2026-07-15
+h	55677db95eb5ddcca47394d188610029f06101ee7d1d8e63d9444c9c5cb04ae1	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	princess.apk (CAMELSPY) — Android-шпигун	https://cert.gov.ua/article/6288271	2026-04-15
+h	742b23f11491ee61f1f09da26726f8fc58785e889b3a0a4f45e7b6a1ba6adca0	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	latest.apk — у переліку UAC-0244, родину в статті не вказано	https://cert.gov.ua/article/6288271	2026-04-15
+h	827d77be9a145df7826558ec62fdefb1609827001f182b6b900511109858c80f	block	невідомо (блог; «ймовірно РФ»)	«DELTA.mil.gov.ua (РФ).apk» — підробка під DELTA, стілер галереї/файлів; СУМНІВНО: блог, не вендор, AV-детектів не було	https://threatintelligence.substack.com/p/malicious-delta-themed-android-app	2025-03-11
+h	852fb97e23fe551c4a962ea752b19c5479e91d9c637f31589bdd79f91c8216bf	block	HYDRA під GRISELDA (розсилка в Signal)	Griselda.apk — підроблена «мобільна версія» GRISELDA, стілер HYDRA (cookie, контакти, кейлогер)	https://cert.gov.ua/article/6280563	2024-09-04
+h	9dd6c5def9e5897e230e12966f21cd6148ced3b3903d78bdb88079b0f4c7e73d	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	princess.apk (CAMELSPY) — Android-шпигун, інша збірка	https://cert.gov.ua/article/6288271	2026-04-15
+h	c8c5d2e0d2a29417c4a89c55c4a0e452b948b1429418eda84be725774504a35c	block	UAC-0210 (модифікований «Очі»)	1.9.4.apk — модифікований застосунок «Очі»: краде логін/пароль і GPS-координати	https://cert.gov.ua/article/6280563	2024-09-04
+h	d9810fa6aa59864ceef509ed551da85fce31d69cfcd78f2f8b146c761387370e	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	map.apk — у переліку UAC-0244, родину в статті не вказано	https://cert.gov.ua/article/6288271	2026-04-15
+i	150.107.31.194	warn	APT44 (Sandworm)	сервер (порт 18000), що генерував QR прив'язки пристрою Signal	https://cloud.google.com/blog/topics/threat-intelligence/russia-targeting-signal-messenger	2025-02-19
+i	152.89.198.76	warn	HYDRA під GRISELDA / UAC-0210	мережевий індикатор кампанії (у статті без розбивки на роль)	https://cert.gov.ua/article/6280563	2024-09-04
+i	167.17.188.244	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	C2 CAMELSPY	https://cert.gov.ua/article/6288271	2026-04-15
+i	176.57.212.217	warn	UAC-0185 (UNC4221)	інфраструктура фішингу під Кропиву/Тенету (блок 2024-01-16)	https://cert.gov.ua/article/6281632	2024-12-07
+i	185.169.107.44	warn	UNC5812 «Civil Defense» — CRAXSRAT/SUNSPINNER	відкритий каталог для розповсюдження шкідників	https://cloud.google.com/blog/topics/threat-intelligence/russian-espionage-influence-ukrainian-military-recruits-anti-mobilization-narratives	2024-10-28
+i	185.225.35.75	warn	UAC-0185 (UNC4221)	C2 (hXXp://185[.]225.35.75:30555/cc) у блоці 2022-09-12 разом із delta_1.0.0.apk	https://cert.gov.ua/article/6281632	2024-12-07
+i	185.27.134.204	warn	HYDRA під GRISELDA / UAC-0210	мережевий індикатор кампанії (у статті без розбивки на роль)	https://cert.gov.ua/article/6280563	2024-09-04
+i	185.27.134.57	warn	HYDRA під GRISELDA / UAC-0210	мережевий індикатор кампанії (у статті без розбивки на роль)	https://cert.gov.ua/article/6280563	2024-09-04
+i	193.203.202.168	warn	UAC-0185 (UNC4221)	інфраструктура фішингу під Кропиву/Тенету (блок 2024-01-16)	https://cert.gov.ua/article/6281632	2024-12-07
+i	206.71.149.194	warn	UNC5812 «Civil Defense» — CRAXSRAT/SUNSPINNER	C2 для отримання адрес розповсюдження	https://cloud.google.com/blog/topics/threat-intelligence/russian-espionage-influence-ukrainian-military-recruits-anti-mobilization-narratives	2024-10-28
+i	217.144.102.219	warn	UAC-0185 (UNC4221)	інфраструктура блоку 2022-09-12 (підробки DELTA/Telegram, delta_1.0.0.apk)	https://cert.gov.ua/article/6281632	2024-12-07
+i	217.151.229.29	warn	UAC-0185 (UNC4221)	інфраструктура фішингу під Кропиву/Тенету (блок 2024-01-16)	https://cert.gov.ua/article/6281632	2024-12-07
+i	31.134.121.63	warn	HYDRA під GRISELDA / UAC-0210	мережевий індикатор кампанії (у статті без розбивки на роль)	https://cert.gov.ua/article/6280563	2024-09-04
+i	45.147.179.185	warn	UAC-0185 (UNC4221)	інфраструктура блоку 2022-09-12 (підробки DELTA/Telegram, delta_1.0.0.apk)	https://cert.gov.ua/article/6281632	2024-12-07
+i	46.30.44.144	warn	UAC-0185 (UNC4221)	інфраструктура блоку 2022-09-12 (підробки DELTA/Telegram, delta_1.0.0.apk)	https://cert.gov.ua/article/6281632	2024-12-07
+i	62.113.110.100	warn	UAC-0185 (UNC4221)	інфраструктура блоку 2022-09-12 (підробки DELTA/Telegram, delta_1.0.0.apk)	https://cert.gov.ua/article/6281632	2024-12-07
+i	79.137.80.206	warn	HYDRA під GRISELDA / UAC-0210	мережевий індикатор кампанії (у статті без розбивки на роль)	https://cert.gov.ua/article/6280563	2024-09-04
+i	91.149.221.187	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	C2 CAMELSPY; також роздача APK (:5000/download/apk)	https://cert.gov.ua/article/6288271	2026-04-15
+i	91.149.221.251	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	C2 CAMELSPY (:5000/upload)	https://cert.gov.ua/article/6288271	2026-04-15
+i	91.149.253.134	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	C2 CAMELSPY	https://cert.gov.ua/article/6288271	2026-04-15
+i	91.149.253.99	block	UAC-0244 (раніше UAC-0247) — CAMELSPY	C2 CAMELSPY	https://cert.gov.ua/article/6288271	2026-04-15

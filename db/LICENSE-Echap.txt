@@ -1,0 +1,12 @@
+Stalkerware Indicators of Compromise
+
+Автор: Echap (echap.eu.org) — французька асоціація, що протидіє кібернасильству.
+Джерело: https://github.com/AssoEchap/stalkerware-indicators
+Ліцензія: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Зміни: ZeroBite перетворює файли ioc.yaml і watchware.yaml на компактну базу
+(назви пакетів, сертифікати підпису, домени) і використовує її лише на телефоні.
+
+Автори бази просять: якщо вона вам корисна, підтримайте організацію, що допомагає
+жінкам, які постраждали від насильства, у вашій країні.

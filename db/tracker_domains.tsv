@@ -1,0 +1,79 @@
+# ZeroBite — домени трекерів (власний список; id — як у Trackers.kt). Аналітику й атрибуцію блокуємо, рекламу — ні (правила Google Play), звіти про збої — поки ні (рішення 03.12).
+# Третій стовпець: show — лише позначаємо: службове (push, посилання, які людина відкриває сама) і Facebook —
+# через graph.facebook.com у застосунках іде й реклама Facebook (рішення 03.12). Порожньо — за видом трекера (scan/Trackers.kt).
+graph.facebook.com	facebook-analytics	show
+connect.facebook.net	facebook-analytics	show
+an.facebook.com	facebook-ads
+app-measurement.com	firebase-analytics
+firebaselogging-pa.googleapis.com	firebase-analytics
+firebaselogging.googleapis.com	firebase-analytics
+google-analytics.com	google-analytics
+analytics.google.com	google-analytics
+doubleclick.net	google-admob
+googlesyndication.com	google-admob
+googleadservices.com	google-admob
+admob.com	google-admob
+crashlytics.com	google-crashlytics
+crashlyticsreports-pa.googleapis.com	google-crashlytics
+appsflyer.com	appsflyer
+appsflyersdk.com	appsflyer
+adjust.com	adjust
+adjust.io	adjust
+adj.st	adjust	show
+branch.io	branch
+app.link	branch	show
+kochava.com	kochava
+singular.net	singular
+sng.link	singular	show
+tenjin.com	tenjin
+tenjin.io	tenjin
+amplitude.com	amplitude
+mixpanel.com	mixpanel
+segment.io	segment
+segment.com	segment
+flurry.com	flurry
+heapanalytics.com	heap
+braze.com	braze
+appboy.com	braze
+clevertap.com	clevertap
+wzrkt.com	clevertap
+moengage.com	moengage
+onesignal.com	onesignal	show
+sentry.io	sentry
+applovin.com	applovin
+applvn.com	applovin
+ironsrc.com	ironsource
+ironsrc.mobi	ironsource
+supersonicads.com	ironsource
+unityads.unity3d.com	unity-ads
+chartboost.com	chartboost
+vungle.com	vungle
+inmobi.com	inmobi
+startappservice.com	startapp
+criteo.com	criteo
+criteo.net	criteo
+taboola.com	taboola
+outbrain.com	outbrain
+mintegral.com	mintegral
+rayjump.com	mintegral
+appmetrica.yandex.net	yandex-metrica
+appmetrica.yandex.com	yandex-metrica
+mc.yandex.ru	yandex-metrica
+an.yandex.ru	yandex-ads
+yandexadexchange.net	yandex-ads
+tracker-api.my.com	mytracker
+target.my.com	vk-ads
+ad.mail.ru	vk-ads
+umeng.com	umeng
+umengcloud.com	umeng
+bugly.qq.com	tencent-bugly
+mta.qq.com	tencent-mta
+gdt.qq.com	tencent-mta
+pangle.io	pangle
+byteoversea.com	pangle
+hm.baidu.com	baidu
+mobads.baidu.com	baidu	show
+jpush.cn	jpush	show
+jiguang.cn	jpush	show
+getui.com	getui	show
+igexin.com	getui	show

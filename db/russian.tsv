@@ -1,0 +1,43 @@
+# ZeroBite — застосунки російських розробників і сервісів (власний список, ведемо самі)
+# Рядок: префікс назви пакета <табуляція> хто стоїть за застосунком. Збіг — пакет дорівнює префіксу чи починається з «префікс.».
+ru.yandex	Яндекс
+com.yandex	Яндекс
+ru.kinopoisk	Кінопоиск (Яндекс)
+com.vkontakte.android	ВКонтакте (VK)
+com.vk	VK
+ru.vk	VK
+ru.ok	Одноклассники (VK)
+ru.mail	Mail.ru (VK)
+com.my.mail	Mail.ru (VK)
+ru.oneme.app	MAX (VK)
+ru.dzen	Дзен (VK)
+com.kaspersky	Kaspersky
+com.kms	Kaspersky
+com.drweb	Dr.Web
+ru.sberbankmobile	Сбербанк
+ru.sberbank	Сбербанк
+ru.vtb24	ВТБ
+ru.alfabank	Альфа-Банк (росія)
+ru.tinkoff	Т-Банк (Тінькофф)
+com.idamob.tinkoff	Т-Банк (Тінькофф)
+ru.raiffeisen	Райффайзенбанк (росія)
+ru.gosuslugi	Госуслуги
+ru.rostel	Госуслуги
+ru.mos	Уряд Москви
+ru.rutube	Rutube
+com.wildberries	Wildberries
+ru.ozon	Ozon
+ru.avito	Авито
+ru.hh	HeadHunter
+ru.dublgis	2ГИС
+ru.rambler	Рамблер
+ru.mts	МТС
+com.mts	МТС
+ru.megafon	МегаФон
+ru.beeline	Билайн
+ru.tele2	Tele2 (росія)
+ru.cian	Циан
+ru.litres	ЛитРес
+com.yandex.browser	Яндекс Браузер
+ru.iiko	iiko
+com.icq	ICQ (VK)
