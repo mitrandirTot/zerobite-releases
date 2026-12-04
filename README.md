@@ -21,7 +21,7 @@ ZeroBite перевіряє встановлені застосунки на ш�
 
 ## Як встановити
 
-1. Відкрийте на телефоні сторінку [Releases](https://github.com/mitrandirTot/zerobite-releases/releases) і завантажте файл `zerobite-<версія>.apk`.
+1. Відкрийте на телефоні посилання **https://github.com/mitrandirTot/zerobite-releases/releases/latest/download/zerobite.apk** — завантаження почнеться одразу (завжди остання версія). Або сторінка [Releases](https://github.com/mitrandirTot/zerobite-releases/releases) → файл `zerobite.apk`.
 2. Відкрийте завантажений файл. Android попросить дозволити браузеру (чи «Файлам») встановлювати застосунки — дозвольте.
 3. Встановіть ZeroBite.
 4. **Заберіть дозвіл назад:** Налаштування → Застосунки → браузер (чи «Файли») → «Встановлення невідомих застосунків» → вимкнути. ZeroBite нагадає про це в «Налаштуваннях телефона».
