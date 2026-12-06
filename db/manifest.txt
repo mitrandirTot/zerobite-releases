@@ -1,5 +1,5 @@
 zerobite-db 1
-version 2026120602
+version 2026120603
 built 2026-12-06
 file campaigns.tsv 2ad01ceac81f7579f1f2ebe1ab619e75419bfb513e1e2d674b31515c92e533bc 24900
 file malware.tsv 2d19ba2ccc67903d41842c04a1cd201ccd391392e42ead011c98aef33e44ae04 194
@@ -8,4 +8,4 @@ file tracker_domains.tsv 5e9a85511a198fe01530fcf2df390556a4ffd9bd1a1f9f457aa27cf
 file ru_by.tsv a0b808a8d62beac75b36be637fc245ccef961986c3661edff5c4cc5d9de4f1f2 17900
 file russian.tsv 8ba66c3b514752f364abbc48987300f6436f2145e4a119015609cd0190661edf 1459
 file ads.tsv 74ed8fb01dec65b2960920622aa6b034865e690a10dce0d87de1c0277b35f1a6 1655
-app 105 0.1.5 c90ffcc267eaf2e7e7918e62a22dd41a0f7d31f3a69a51017f7bdc23f7044ccc https://github.com/mitrandirTot/zerobite-releases/releases/download/v0.1.5/zerobite-0.1.5.apk
+app 106 0.1.6 68443ce620f24b0c74bffa6a564671c3c199ff28e4ee218fb3e82c6983ab2c88 https://github.com/mitrandirTot/zerobite-releases/releases/download/v0.1.6/zerobite-0.1.6.apk
