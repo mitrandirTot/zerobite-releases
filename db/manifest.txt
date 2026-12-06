@@ -1,11 +1,11 @@
 zerobite-db 1
-version 2026120402
-built 2026-12-04
+version 2026120601
+built 2026-12-06
 file campaigns.tsv 2ad01ceac81f7579f1f2ebe1ab619e75419bfb513e1e2d674b31515c92e533bc 24900
 file malware.tsv 2d19ba2ccc67903d41842c04a1cd201ccd391392e42ead011c98aef33e44ae04 194
 file spyware.tsv 0ebf00b83d933d751cf41aac7bc1549d17591fb82c8ff3ce9f2098131b59f6d6 102698
-file tracker_domains.tsv 88be387988f4eaf76435ef38b359149dccd0b3ecbd7b843bd738967947f646eb 2589
+file tracker_domains.tsv 5e9a85511a198fe01530fcf2df390556a4ffd9bd1a1f9f457aa27cf16f52cd49 2732
 file ru_by.tsv a0b808a8d62beac75b36be637fc245ccef961986c3661edff5c4cc5d9de4f1f2 17900
 file russian.tsv 8ba66c3b514752f364abbc48987300f6436f2145e4a119015609cd0190661edf 1459
 file ads.tsv 74ed8fb01dec65b2960920622aa6b034865e690a10dce0d87de1c0277b35f1a6 1655
-app 103 0.1.3 882d1bb3d83aa8666f59562c0718ad45a5e3458bfad34d58e2c0659fcf361f2c https://github.com/mitrandirTot/zerobite-releases/releases/tag/v0.1.3
+app 104 0.1.4 152a803c7faf93ade013340a2e6240d7d84f8a7d2a2774d8f5618a4b12710de1 https://github.com/mitrandirTot/zerobite-releases/releases/tag/v0.1.4
